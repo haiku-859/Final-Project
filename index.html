@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opol Fire Station</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="./Photos/logo.jpg" alt="Opol Fire Station Logo" class="logo"> 
+            </a>
+        <h1>OPOL FIRE STATION</h1>    
+            <div class="dropdown">
+                <button class="menu" type="button" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                    <ul class="nav-list">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#Services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+            </div>
+        </nav>
+
+    </header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+         
+            <div class="hero-text">
+            <h1>About Us</h1>
+            <p id="ofs">The Opol Fire Station is the local unit of the Bureau of Fire Protection
+                 (BFP) Region 10 in Opol, Misamis Oriental, we are located at Opol Gym, M. Vacalares 
+                St, Opol, 9016 Misamis Oriental, For emergencies, please call us:</p>
+            </div>
+           
+            <div class="action-buttons">
+                <button type="button" class="copy-btn" id="hero-num">0975-842-9491</button>
+                <p id="inst">click to copy the number to clipboard</p> 
+            </div>
+
+        </div>
+    </section>
+
+<section class="About" id="about">
+
+  <div class="about-vision">
+    <div class="vision">
+      <h2 id="vi">Vision</h2>
+      <p>"A modern and trusted fire and emergency service,
+         building safe and resilient communities."</p>
+    </div>
+    <div class="about-design">
+
+    </div>
+  </div>
+
+  <div class="about-mission">
+    <div class="about-placeholder">
+    </div>
+    <div class="mission">
+      <h2>Mission</h2>
+      <p>"We protect life, property, and the environment through an integrated system of prevention,
+         response, and investigation, strengthening public safety and community resilience."</p>
+    </div>
+  </div>
+
+  <div class="core-values">
+    <h2>Core Values</h2>
+    <ul>
+      <li>Tapat na Paglilingkod (Integrity)</li>
+      <li>Galing sa Gawain (Competence)</li>
+      <li>Pusong Nag-aalab (Compassion)</li>
+    </ul>
+  </div>
+
+</section>
+
+<section class="services-section" id="Services">
+  <h2>Our Services</h2>
+  <p>Click on a service below to view details:</p>
+
+  <div class="services-grid">
+    <div class="service-card" onclick="openModal('modal-prevention')">
+      Fire Prevention and Education
+    </div>
+    <div class="service-card" onclick="openModal('modal-emergency')">
+      Emergency Response
+    </div>
+    <div class="service-card" onclick="openModal('modal-investigation')">
+      Fire Investigation
+    </div>
+    <div class="service-card" onclick="openModal('modal-programs')">
+      Public Safety Programs
+    </div>
+  </div>
+</section>
+
+<div id="modal-prevention" class="modal" onclick="closeOutside(event, 'modal-prevention')">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('modal-prevention')">&times;</span>
+    <h3>Fire Prevention and Education</h3>
+    <p>We conduct Fire Safety Inspection Certificates (FSIC) for business permits, 
+        building plan reviews, and fire safety seminars for schools and barangays in Opol.</p>
+  </div>
+</div>
+
+<div id="modal-emergency" class="modal" onclick="closeOutside(event, 'modal-emergency')">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('modal-emergency')">&times;</span>
+    <h3>Emergency Response</h3>
+    <p>24/7 rapid firefighting, rescue, and emergency medical assistance. 
+        For emergencies in Opol, call <strong>0975-842-9491</strong>.</p>
+  </div>
+</div>
+
+<div id="modal-investigation" class="modal" onclick="closeOutside(event, 'modal-investigation')">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('modal-investigation')">&times;</span>
+    <h3>Fire Investigation</h3>
+    <p>Determining the origin and cause of fire incidents, issuing fire incident reports
+         for insurance or legal needs, and enforcing the Fire Code of the Philippines.</p>
+  </div>
+</div>
+
+<div id="modal-programs" class="modal" onclick="closeOutside(event, 'modal-programs')">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('modal-programs')">&times;</span>
+    <h3>Public Safety Programs</h3>
+    <p>Community fire drills, Oplan Ligtas na Pamayanan (OLP), 
+        Kiddie/Junior Fire Marshal activities, and fire brigade training.</p>
+  </div>
+</div>
+
+
+</main>
+<footer id="finally">
+   <section class="footer" id="contact">
+        
+   
+    <div class="contacts">
+            <h2>Contact Us:</h2>
+                
+        <ul>
+  <li>Fire & Emergency Hotline: <button type="button" class="copy-btn">0975-842-9491</button></li>
+  <li>Municipal Fire Marshal: <button type="button" class="copy-btn">0927-570-5140</button></li>
+  <li>Email: <a href="mailto:opolfs_bfp10@yahoo.com">opolfs_bfp10@yahoo.com</a></li>
+  <li>Facebook: <a href="https://facebook.com" target="_blank">@opol.firestation</a></li>
+</ul>
+
+    </div>
+    <p>&copy; 2024 Opol Fire Station. All rights reserved.</p>
+     </section>
+</footer>
+</body>
+
+</html>
